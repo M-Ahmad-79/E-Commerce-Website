@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopHub - Your Ultimate E-Commerce Platform</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <i class="fas fa-shopping-bag"></i>
+                <span>ShopHub</span>
+            </div>
+            
+            <div class="nav-search">
+                <input type="text" id="searchInput" placeholder="Search products...">
+                <button id="searchBtn"><i class="fas fa-search"></i></button>
+            </div>
+            
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+                <a href="shop.html">Shop</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+                <a href="login.html" class="btn-login">
+                    <i class="fas fa-user"></i>
+                </a>
+            </div>
+
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html">Home</a>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="shop.html">Shop</a>
+        <a href="login.html">Login</a>
+    </div>
+
+    
+    <section class="hero">
+        <div class="hero-slider">
+            <div class="hero-slide active" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                <div class="hero-content">
+                    <h1>Summer Collection 2026</h1>
+                    <p>Up to 70% OFF on selected items</p>
+                    <a href="shop.html" class="btn btn-primary">Shop Now</a>
+                </div>
+                <div class="hero-image">
+                    <i class="fas fa-shopping-bags"></i>
+                </div>
+            </div>
+
+            <div class="hero-slide" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                <div class="hero-content">
+                    <h1>Exclusive Deals</h1>
+                    <p>Limited time offers on premium brands</p>
+                    <a href="shop.html" class="btn btn-primary">Explore</a>
+                </div>
+                <div class="hero-image">
+                    <i class="fas fa-gift"></i>
+                </div>
+            </div>
+
+            <div class="hero-slide" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                <div class="hero-content">
+                    <h1>Fast & Free Shipping</h1>
+                    <p>On orders over $50</p>
+                    <a href="shop.html" class="btn btn-primary">Order Now</a>
+                </div>
+                <div class="hero-image">
+                    <i class="fas fa-truck"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-controls">
+            <button class="hero-btn prev" id="prevSlide"><i class="fas fa-chevron-left"></i></button>
+            <button class="hero-btn next" id="nextSlide"><i class="fas fa-chevron-right"></i></button>
+        </div>
+
+        <div class="hero-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+        </div>
+    </section>
+
+    
+    <section class="categories">
+        <div class="container">
+            <h2>Shop by Category</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <i class="fas fa-laptop"></i>
+                    <h3>Electronics</h3>
+                    <p>3,450 products</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-shirt"></i>
+                    <h3>Fashion</h3>
+                    <p>5,230 products</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-home"></i>
+                    <h3>Home & Garden</h3>
+                    <p>2,180 products</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-shoe-prints"></i>
+                    <h3>Footwear</h3>
+                    <p>1,890 products</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-dumbbell"></i>
+                    <h3>Sports</h3>
+                    <p>2,540 products</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-book"></i>
+                    <h3>Books</h3>
+                    <p>4,120 products</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="offer-banner">
+        <div class="offer-content">
+            <h2>Flash Sale</h2>
+            <p>Limited time only - 48 hours left!</p>
+            <div class="countdown">
+                <div class="countdown-item">
+                    <span id="hours">24</span>
+                    <label>Hours</label>
+                </div>
+                <div class="countdown-item">
+                    <span id="minutes">59</span>
+                    <label>Minutes</label>
+                </div>
+                <div class="countdown-item">
+                    <span id="seconds">59</span>
+                    <label>Seconds</label>
+                </div>
+            </div>
+            <a href="shop.html" class="btn btn-white">View Deals</a>
+        </div>
+    </section>
+
+    
+    <section class="trending-products">
+        <div class="container">
+            <h2>Trending Products</h2>
+            <div class="products-grid" id="trendingProducts">
+                
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="features" id="features">
+        <div class="container">
+            <h2>Why Choose ShopHub?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-truck"></i>
+                    <h3>Free Shipping</h3>
+                    <p>On orders over $50 worldwide</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-undo"></i>
+                    <h3>Easy Returns</h3>
+                    <p>30-day return policy</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Secure Payment</h3>
+                    <p>100% secure transactions</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-headset"></i>
+                    <h3>24/7 Support</h3>
+                    <p>Dedicated customer service</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="newsletter">
+        <div class="container">
+            <h2>Subscribe to Our Newsletter</h2>
+            <p>Get exclusive deals and updates delivered to your inbox</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    
+    <section class="about" id="about">
+        <div class="container">
+            <h2>About ShopHub</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Your Trusted E-Commerce Partner</h3>
+                    <p>ShopHub is your one-stop destination for quality products at unbeatable prices. Since 2020, we've been serving millions of customers worldwide with dedication and excellence.</p>
+                    <p>We believe in providing not just products, but experiences. Our carefully curated selection ensures you get the best value for your money, backed by our commitment to customer satisfaction.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h4>10M+</h4>
+                            <p>Happy Customers</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>50K+</h4>
+                            <p>Products</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>100+</h4>
+                            <p>Countries</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>24/7</h4>
+                            <p>Support</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>About ShopHub</h4>
+                    <p>Your trusted online marketplace for quality products at unbeatable prices.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Email: support@shophub.com</p>
+                    <p>Phone: +1 (555) 123-4567</p>
+                    <p>Address: 123 Commerce St, NY 10001</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ShopHub. All rights reserved.</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-amex"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
+
+
